@@ -1,0 +1,9 @@
+[project]
+name = "Weapon FOV"
+version = "1.0.0"
+description = "A slider for how big your first-person gun looks in Borderlands: The Pre-Sequel (weapon / viewmodel FOV)."
+authors = [{ name = "Oreo" }]
+
+[tool.sdkmod]
+supported_games = ["TPS"]
+coop_support = "ClientSide"
